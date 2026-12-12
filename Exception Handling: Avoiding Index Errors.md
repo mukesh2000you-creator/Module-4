@@ -11,6 +11,8 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="515" height="173" alt="Screenshot 2026-12-10 110446" src="https://github.com/user-attachments/assets/12bb1320-2f5a-4d11-ab11-87d22a5766e1" />
 

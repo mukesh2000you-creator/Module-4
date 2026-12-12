@@ -30,6 +30,8 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
+Name: Mukesh Manohar  
+Reg no: 26019585
 
 <img width="807" height="146" alt="Screenshot 2026-12-10 110325" src="https://github.com/user-attachments/assets/04586e83-e513-4a08-84aa-1ee91af663e4" />
 
