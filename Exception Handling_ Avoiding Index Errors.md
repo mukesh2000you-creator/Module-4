@@ -14,11 +14,20 @@ To write a Python program that handles an **IndexError** when trying to access a
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="515" height="173" alt="Screenshot 2026-12-10 110446" src="https://github.com/user-attachments/assets/12bb1320-2f5a-4d11-ab11-87d22a5766e1" />
+```python
+list1 = [10, 20, 30, 40]
+
+try:
+    print("Element at index 5:", list1[5])
+except IndexError:
+    print("You're out of list range")
+```
 
 ## Output
 
-<img width="366" height="58" alt="Screenshot 2026-12-10 110453" src="https://github.com/user-attachments/assets/d0251da7-1c7c-4a70-96a9-2c313defa7e4" />
+```text
+You're out of list range
+```
 
 ## Result
-Thus, the Python program to handle an IndexError when accessing an element beyond the range of a list was written and executed successfully, and the output was verified.
+The program catches the `IndexError` using `try...except` and displays `"You're out of list range"`.

@@ -14,12 +14,27 @@ To write a Python program that calculates the **area of a circle** based on the 
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="423" height="277" alt="Screenshot 2026-12-10 110100" src="https://github.com/user-attachments/assets/37d8ff37-f91b-447b-bfca-4c05c7c07115" />
+```python
+import math
+
+
+class cse:
+    def mech(self, r):
+        area = math.pi * (r ** 2)
+        print(f"Area of the circle: {area:.2f}")
+
+
+radius = float(input("Enter the radius of the circle: "))
+obj = cse()
+obj.mech(radius)
+```
 
 ## Output
 
-<img width="331" height="115" alt="Screenshot 2026-12-10 110108" src="https://github.com/user-attachments/assets/0f9776b3-ba24-43d1-8499-a2f8936c73d4" />
-
+```text
+Enter the radius of the circle: 5
+Area of the circle: 78.54
+```
 
 ## Result
-Thus, the Python program to calculate the area of a circle using the class cse and the method mech was written and executed successfully, and the output was verified.
+The program creates an instance of class `cse` and calculates the area of the circle using the `mech` method.

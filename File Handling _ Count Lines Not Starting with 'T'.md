@@ -15,11 +15,25 @@ To write a Python program that counts the number of lines in a text file `story.
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="493" height="185" alt="Screenshot 2026-12-10 110603" src="https://github.com/user-attachments/assets/6d029f9e-567b-42e8-80c3-2775ec92e8dd" />
+```python
+from pathlib import Path
+
+story_path = Path(__file__).parent / "story.txt"
+count = 0
+
+with open(story_path, "r", encoding="utf-8") as file:
+    for line in file:
+        if not line.startswith("T"):
+            count += 1
+
+print("Number of lines not starting with 'T':", count)
+```
 
 ## Output
 
-<img width="425" height="152" alt="Screenshot 2026-12-10 110608" src="https://github.com/user-attachments/assets/7cd1ee30-c182-41ea-9d83-33cd953fb3db" />
+```text
+Number of lines not starting with 'T': 3
+```
 
 ## Result
-Thus, the Python program to count the number of lines in story.txt that do not start with 'T' was written and executed successfully, and the output was verified.
+The program reads `story.txt` and counts the number of lines that do not start with `'T'`.
